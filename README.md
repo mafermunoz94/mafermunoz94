@@ -6,6 +6,8 @@ I'm María Fernanda Muñoz (you can call me Maria). I'm a lawyer and economist i
 
 I'm currently studying my Master's in Computational Analysis and Public Policy at the University of Chicago, working on a semantic search platform for Mexican federal court rulings. 
 
+***
+
 ### Projects 
 
 Archivero: I'm currently working on a platform that integrates all federal judicial rulings in one place to facilitate semantic search and relevant ruling retrieval for lawyers in Mexico. 
@@ -19,6 +21,7 @@ Ojo Piojo: also known as Accountable Justice Lab. This project was aimed at crea
 
 [Plataforma de Sentencias Relevantes](https://apps.cjf.gob.mx/PlataformaSentenciasRelevantes/Modules/Index.aspx): created within Mexico's Federal Judiciary (former Consejo de la Judicatura Federal). It's a platform created to publicize high-interest court rulings that contain a relevant legal reasoning. This platform contains a legal ontology that maps legal concepts with their rulings and with each other to better understand how legal content is interrelated. 
 
+***
 ### Contact 
 
 I'm always eager to connect with people who share similar interests and to learn from them! 
